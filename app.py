@@ -19,7 +19,7 @@ def load_artifacts():
 
 model, feature_names = load_artifacts()
 
-# --- Training-time encoding (same as notebook) -------------------------------
+# --- Training-time encoding -------------------------------
 # LabelEncoder  : Education_Level  -> Graduate=0, Not Graduate=1
 # OneHot(drop first) baselines     -> Employment_Status=Business, Marital_Status=Married,
 #                                     Loan_Purpose=Business, Property_Area=Rural,
