@@ -11,7 +11,7 @@ Enter an applicant's details → get *Approved / Rejected*, an approval probabil
 ![Accuracy](https://img.shields.io/badge/Accuracy-91%25-brightgreen)
 ![F1](https://img.shields.io/badge/F1--score-0.912-brightgreen)
 
-### 🔗 [Live Demo → YOUR-APP-LINK.streamlit.app](https://YOUR-APP-LINK.streamlit.app)
+### 🔗 [Live Demo → YOUR-APP-LINK.streamlit.app](https://creditwise-loan-approval-ml.streamlit.app/)
 
 </div>
 
